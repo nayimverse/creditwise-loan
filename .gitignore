@@ -1,0 +1,17 @@
+# Local datasets and generated data
+loan_approval_data.csv
+*.csv
+*.xlsx
+*.xls
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and editor files
+.venv/
+venv/
+env/
+.env
+.vscode/
